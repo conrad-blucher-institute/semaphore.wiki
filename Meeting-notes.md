@@ -13,3 +13,12 @@ Current state of the implementation additional notes:
 
 
 ![image](https://github.com/conrad-blucher-institute/semaphore/assets/61627858/bb52de0c-b88b-4294-a67f-4fa67091d635)
+
+#September 1st
+
+* Flag Builder Proposal
+* Code status
+* Beto's virtual environment
+* Next steps
+
+
