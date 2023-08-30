@@ -14,7 +14,7 @@ Current state of the implementation additional notes:
 
 ![image](https://github.com/conrad-blucher-institute/semaphore/assets/61627858/bb52de0c-b88b-4294-a67f-4fa67091d635)
 
-# September 1st
+# September 1, 2023
 
 * Flag Builder Proposal
 * Code status
