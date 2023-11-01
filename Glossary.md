@@ -1,4 +1,4 @@
-* Actual - An actual measurement taken by a sensor. 
+* **Actual **- An actual measurement taken by a sensor. 
 * Execution Time - Execution time is the time in which an instance of Semaphore is run.
 * Generated Time - Generated time is in reference to input data. It is the date time in which that Actual or Prediction was created. For an Actual its most likely when the sensor recorded that data point, for a Prediction it is the time when that predictive model created the prediction.
 * Input - Input in reference to Semaphore refers to data going into a model. Data collected through data ingestion and requested by DSPEC input specifications.
