@@ -8,9 +8,14 @@
 
 # 1. Semaphore.Core 
 
+0. Source image as TensorFlow 2.13 
 1. Python V.3.10
-2. Pip dependencies requirements.txt
-3. Semaphore Source Code
+2. Activate environment 
+3. copy requirements.txt and install dependencies 
+4. Copy Semaphore Source Code to container image
+5. Port mapping to host network?
+6. Volumes #Where are files going to live? How do we access them?
+6.1. Where do we store log files? Do we pull them out? They should be persistent 
 
 
 # 2. Semaphore.API 
