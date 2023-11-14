@@ -8,6 +8,10 @@
 
 # 1. Semaphore.Core 
 
+1. Python V.3.10
+2. Pip dependencies requirements.txt
+3. Semaphore Source Code
+
 
 # 2. Semaphore.API 
 
