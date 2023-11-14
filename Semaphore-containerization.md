@@ -16,6 +16,7 @@
 5. Port mapping to host network?
 6. Volumes #Where are files going to live? How do we access them?
 6.1. Where do we store log files? Do we pull them out? They should be persistent 
+7. Install cronjob appropriately. Host machine or container?
 
 
 # 2. Semaphore.API 
