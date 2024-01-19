@@ -8,10 +8,10 @@ from sqlalchemy import select
 load_dotenv()
 
 
-def run_test(dbIsPresistant: bool = True):
+def run_test(dbIsPersistent: bool = True):
     DBM = SQLAlchemyORM()
 
-    if(not dbIsPresistant):
+    if(not dbIsPersistent):
         DBM.drop_DB()
         DBM.create_DB()
         DBM.insert_external_location_code('BHP', 'NOAATANDC', '8775870', 0)
