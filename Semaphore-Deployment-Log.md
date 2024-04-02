@@ -1,4 +1,4 @@
-# 1st deployment (First move to production)
+# 4/4/2024 1st deployment (First move to production)
 
 NGNIX Initialization Plan
 
