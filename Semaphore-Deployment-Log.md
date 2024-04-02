@@ -1,5 +1,5 @@
 # 4/4/2024 1st deployment (First move to production)
-
+## Plan
 NGNIX Initialization Plan
 
 Deployment Plan:
@@ -8,3 +8,5 @@ Deployment Plan:
 3. Clone Semaphore Repository
 4. Run deployment script for tag (TBD - Wednesday 4/3): `sudo bash ./tools/deploy.sh [tag]`
 5. Read checksum value to determine if deployment was successful: `echo $?`
+
+## Result
