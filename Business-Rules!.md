@@ -10,6 +10,7 @@
 * Functions require Pylance type documentation and function documentation.
 * Files require a file header.
 * Nothing should be published to dev without going through a pull request first!
+* No manual edits in sherlock-dev or sherlock-prod
 
 ## Reviews
 * A review should include some substantial comment.
