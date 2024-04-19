@@ -4,26 +4,6 @@
 # UML Diagram of Database Migration Interface
 ![image](https://github.com/conrad-blucher-institute/semaphore/assets/91633941/e534915c-f04a-468a-a187-11640fdc936e)
 
-# Scenarios
-## First Update 
-(checking for the table holding the version, or if it doesn't exist do...)
-[details of scenario will go here]
-
-## Rollback from First Update
-[details of scenario will go here]
-
-## Subsequent Updates To One Version Above
-[details of scenario will go here]
-
-## Rollback One Version
-[details of scenario will go here]
-
-## Update Multiple Versions
-[details of scenario will go here]
-
-## Rollback Multiple Versions
-[details of scenario will go here]
-
 # Proposed Tasks (Before First Meeting)
 - Create the Interface Class
 - Create file for noting the target version of the database
