@@ -77,6 +77,7 @@ Predicts 96 hours of water level data at Virginia Key, Florida.
 ***
 
 ##  Inundation
+These models predict inundation at Aransas for each month.
 
 
 
