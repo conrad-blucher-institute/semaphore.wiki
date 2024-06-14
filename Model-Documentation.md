@@ -1,7 +1,7 @@
 #Current Running Models
 
 ## Sherlock-Dev:
-- [ ] Mercury
+- [x] Mercury
 
 
 ## Sherlock-Prod:
