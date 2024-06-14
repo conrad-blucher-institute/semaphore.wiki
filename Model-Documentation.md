@@ -32,31 +32,25 @@ The transform model must have a 1-minute offset after its corresponding magnolia
 Predicts the water level surges for the next 72 hours at Aransas Pass, North Jetty, Port Isabel, and Rockport.
 
 ### Models:
-<html>
-<body>
-<!--StartFragment--><h4>Models and Prediction Span</h4>
-Location | Model | Prediction Span
--- | -- | --
-Aransas Pass | ar_mlp_surge_12h | 12 hours
-  | ar_mlp_surge_24h | 24 hours
-  | ar_mlp_surge_48h | 48 hours
-  | ar_mlp_surge_72h | 72 hours
-North Jetty | nj_mlp_surge_12h | 12 hours
-  | nj_mlp_surge_24h | 24 hours
-  | nj_mlp_surge_48h | 48 hours
-  | nj_mlp_surge_72h | 72 hours
-Port Isabel | pi_mlp_surge_12h | 12 hours
-  | pi_mlp_surge_24h | 24 hours
-  | pi_mlp_surge_48h | 48 hours
-  | pi_mlp_surge_72h | 72 hours
-Rockport | rp_S2S_surge_12h | 12 hours
-  | rp_S2S_surge_24h | 24 hours
-  | rp_S2S_surge_48h | 48 hours
-  | rp_S2S_surge_72h | 72 hours
+| Location       | Model                    | Prediction Span |
+|----------------|--------------------------|-----------------|
+| **Aransas Pass** | ar_mlp_surge_12h         | 12 hours        |
+|                | ar_mlp_surge_24h         | 24 hours        |
+|                | ar_mlp_surge_48h         | 48 hours        |
+|                | ar_mlp_surge_72h         | 72 hours        |
+| **North Jetty** | nj_mlp_surge_12h         | 12 hours        |
+|                | nj_mlp_surge_24h         | 24 hours        |
+|                | nj_mlp_surge_48h         | 48 hours        |
+|                | nj_mlp_surge_72h         | 72 hours        |
+| **Port Isabel** | pi_mlp_surge_12h         | 12 hours        |
+|                | pi_mlp_surge_24h         | 24 hours        |
+|                | pi_mlp_surge_48h         | 48 hours        |
+|                | pi_mlp_surge_72h         | 72 hours        |
+| **Rockport**   | rp_S2S_surge_12h         | 12 hours        |
+|                | rp_S2S_surge_24h         | 24 hours        |
+|                | rp_S2S_surge_48h         | 48 hours        |
+|                | rp_S2S_surge_72h         | 72 hours        |
 
-<!--EndFragment-->
-</body>
-</html>
  
 ### Documentation:
 5/30/2024: All 48-hour and 72-hour models will be temporarily deactivated because they require post-processing that is only possible with an upgrade to dspec version 2.0. Once their dspec version is upgraded, they will be reactivated.
