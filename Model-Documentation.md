@@ -1,6 +1,4 @@
-
-***
-            
+          
 # Model Documentation
 Information and unique requirements for each model
 ##  Magnolia
@@ -35,6 +33,8 @@ The transform model must have a 1-minute offset after its corresponding magnolia
 ### Documentation:
 05/30/2024: We expanded the range of magnolia_transform_12. Initially, this model was missing two inputs. To address this issue, we consulted with the model creator to determine the best course of action, and it was decided to increase the range of inputs to resolve the issue.
   
+***
+
 ##  Surge
 Predicts 72 hours of surge at Aransas Pass, North Jetty, Port Isabel, and RockPort.
 ### Models:
