@@ -94,7 +94,8 @@ Virginia|                          | Surge  |
 ✔️     | 24hr_VirginiaKey_wl       |✔️     | ar_mlp_surge_24h              
 ✔️     | 48hr_VirginiaKey_wl       |❌     | ar_mlp_surge_48h                        
 ✔️     | 72hr_VirginiaKey_wl       |❌     | ar_mlp_surge_72h                  
-✔️     | 96hr_VirginiaKey_wl       |✔️     | nj_mlp_surge_12h                              
+✔️     | 96hr_VirginiaKey_wl       |✔️     | nj_mlp_surge_12h 
+Inundation|                         |                             
 ✔️     | Ar_inundation_apr_12h     |✔️     | nj_mlp_surge_24h              
 ✔️     | Ar_inundation_apr_24h     |❌     | nj_mlp_surge_48h              
 ✔️     | Ar_inundation_apr_48h     |❌     | nj_mlp_surge_72h                             
@@ -105,15 +106,19 @@ Virginia|                          | Surge  |
 ✔️     | Ar_inundation_dec_24h     |✔️     | rp_S2S_surge_12h              
 ✔️     | Ar_inundation_dec_48h     |✔️     | rp_S2S_surge_24h              
 ✔️     | Ar_inundation_feb_12h     |❌     | rp_S2S_surge_48h                            
-✔️     | Ar_inundation_feb_24h     |❌     | rp_S2S_surge_72h                           
+✔️     | Ar_inundation_feb_24h     |❌     | rp_S2S_surge_72h
+✔️      | Ar_inundation_feb_48h                          |Magnolia        |                           
 ✔️     | Ar_inundation_feb_48h     |✔️     | magnolia_12                            
 ✔️     | Ar_inundation_jan_12h     |✔️     | magnolia_24                            
 ✔️     | Ar_inundation_jan_24h     |✔️     | magnolia_48                            
 ✔️     | Ar_inundation_jan_48h     |✔️     | magnolia_transform_12                             
 ✔️     | Ar_inundation_jul_12h     |✔️     | magnolia_transform_24                             
-✔️     | Ar_inundation_jul_24h     |✔️     | magnolia_transform_48                              
-✔️     | Ar_inundation_jul_48h     |✔️     | MLP-OP                             
-✔️     | ar_inundation_jun_12h     |✔️     | ThermalRefuge              
+✔️     | Ar_inundation_jul_24h     |✔️     | magnolia_transform_48
+        |                           |MLP-OP         |                              
+✔️     | Ar_inundation_jul_48h     |✔️     | MLP-OP  
+        |                           |Thermal Refuge        |                           
+✔️     | ar_inundation_jun_12h     |✔️     | ThermalRefuge 
+        |                           |Test       |             
 ✔️     | ar_inundation_jun_24h     |✔️     | test_AI             
 ✔️     | ar_inundation_jun_48h     |✔️     | test_AI_2.0              
 ✔️     | ar_inundation_mar_12h     |           
