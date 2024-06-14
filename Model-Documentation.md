@@ -34,7 +34,9 @@ The transform model must have a 1-minute offset after its corresponding magnolia
 ***
 
 ##  Surge
-Predicts 72 hours of surging water levels at Aransas Pass, North Jetty, Port Isabel, and RockPort.
+
+Predicts the water level surges for the next 72 hours at Aransas Pass, North Jetty, Port Isabel, and Rockport.
+
 ### Models:
 * ar_mlp_surge_12h
 * ar_mlp_surge_24h
