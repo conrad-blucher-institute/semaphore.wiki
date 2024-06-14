@@ -31,7 +31,8 @@ The transform model must have a 1-minute offset after its corresponding magnolia
 
 Predicts the water level surges for the next 72 hours at Aransas Pass, North Jetty, Port Isabel, and Rockport.
 
-### Models:
+
+
 | Location       | Model                    | Prediction Span |
 |----------------|--------------------------|-----------------|
 | **Aransas Pass** | ar_mlp_surge_12h         | 12 hours        |
@@ -59,35 +60,57 @@ Predicts the water level surges for the next 72 hours at Aransas Pass, North Jet
 ##  Virginia Key
 Predicts 96 hours of water level data at Virginia Key, Florida. 
 
-### Models:
-* 12hr_VirginiaKey_wl
-* 24hr_VirginiaKey_wl
-* 48hr_VirginiaKey_wl
-* 72hr_VirginiaKey_wl
-* 96hr_VirginiaKey_wl
+
+
+| Model                      | Prediction Span |
+|----------------------------|-----------------|
+| **12hr_VirginiaKey_wl**    | 12 hours        |
+| **24hr_VirginiaKey_wl**    | 24 hours        |
+| **48hr_VirginiaKey_wl**    | 48 hours        |
+| **72hr_VirginiaKey_wl**    | 72 hours        |
+| **96hr_VirginiaKey_wl**    | 96 hours        |
+
 
 
 ***
 
 ##  Inundation
 
-### Models:
-* There is an inundation model for each month, featuring models with lead times of 12 hours, 24 hours, and 48 hours for each month. 
+
+
+| Month      | 12-hour Lead Time     | 24-hour Lead Time     | 48-hour Lead Time     |
+|------------|-----------------------|-----------------------|-----------------------|
+| **January**   | jan_inundation_12h   | jan_inundation_24h   | jan_inundation_48h   |
+| **February**  | feb_inundation_12h   | feb_inundation_24h   | feb_inundation_48h   |
+| **March**     | mar_inundation_12h   | mar_inundation_24h   | mar_inundation_48h   |
+| **April**     | apr_inundation_12h   | apr_inundation_24h   | apr_inundation_48h   |
+| **May**       | may_inundation_12h   | may_inundation_24h   | may_inundation_48h   |
+| **June**      | jun_inundation_12h   | jun_inundation_24h   | jun_inundation_48h   |
+| **July**      | jul_inundation_12h   | jul_inundation_24h   | jul_inundation_48h   |
+| **August**    | aug_inundation_12h   | aug_inundation_24h   | aug_inundation_48h   |
+| **September** | sep_inundation_12h   | sep_inundation_24h   | sep_inundation_48h   |
+| **October**   | oct_inundation_12h   | oct_inundation_24h   | oct_inundation_48h   |
+| **November**  | nov_inundation_12h   | nov_inundation_24h   | nov_inundation_48h   |
+| **December**  | dec_inundation_12h   | dec_inundation_24h   | dec_inundation_48h   |
+
 
 
 ***
 
 ##  MLP-OP
  
-### Model:
 *  MLP-OP
+
 Predicts 2 days of water temperature data at South Bird Island.
+
 ### Documentation:
 06/05/2024: Deactivated temporarily due to the temporary deactivation of the Packery Channel station.
 ***
 
 ## Thermal Refuge
+
 Predicts the current water temperature in the Laguna Madre canals using historical data from South Bird Island.
+
 ### Model:
 * ThermalRefuge
 
