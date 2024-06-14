@@ -1,6 +1,7 @@
           
 # Model Documentation
-Information and unique requirements for each model
+ Each model deployed on Semaphore comes with unique requirements and specifications tailored to optimize its performance and accuracy in forecasting.
+
 ##  Magnolia
  
 Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas.
