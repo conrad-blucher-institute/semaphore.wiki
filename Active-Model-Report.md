@@ -164,20 +164,3 @@ ThermalRefuge |
 Tests |                      
 ✔️ | test_AI                  
 ✔️ | test_AI_2.0              
-
-
-***
-            
-# Model Documentation
-Information and unique requirements for each model
-##  Magnolia
-
-##  Surge
-
-##  Virginia
-
-##  Inundation
-
-##  MLP-OP
-
-## Thermal Refuge
