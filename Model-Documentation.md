@@ -6,6 +6,8 @@ Information and unique requirements for each model
 ##  Magnolia
 Began running on 
 
+Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas.
+
 ### Models:
 * magnolia_12
    * Predicts 7 hours
@@ -22,12 +24,12 @@ Began running on
 * magnolia_transform_48
    * Uses the previous 43 hours made by magnolia_12 to predict the remaining 5 hours, thereby predicting a total of 48 hours
 
-Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas.
+
 
 ### Requirements:
 * The transform model must have an ofset of 1 minute after its corresponding magnolia mode. For example, magonlia_12 runs at 1:00. magnolia_transform_12 must run at 1:01, to ensure that it grabs the last datapoint magnolia_12 made.
 
-Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas. 
+
  
 ### Changes to model:
 05/30/2024: We expanded the range of magnolia_transform_12. Initially, this model was missing two inputs. To address this issue, we consulted with the model creator to determine the best course of action, and it was decided to increase the range of inputs to resolve the issue.
