@@ -3,11 +3,13 @@
 Key:
 ✔️ - Active
 ❌ - Inactive
+
 ## Sherlock-Dev:
-Active          | Model                         Active | Model
-:-------------- | :--------------------------- | :------------ | :-----------------
+
+Active          | Model                        
+:-------------- | :--------------------------- 
 Virginia |       |          |
-✔️ | 12hr_VirginiaKey_wl |        |      
+✔️ | 12hr_VirginiaKey_wl       
 ✔️ | 24hr_VirginiaKey_wl       
 ✔️ | 48hr_VirginiaKey_wl       
 ✔️ | 72hr_VirginiaKey_wl       
