@@ -79,12 +79,12 @@ Active          | Model
 Active          | Model                     
 :-------------- | :---------------------------
 Virginia |
-:---------------------------------------------|
 ✔️ | 12hr_VirginiaKey_wl       
 ✔️ | 24hr_VirginiaKey_wl       
 ✔️ | 48hr_VirginiaKey_wl       
 ✔️ | 72hr_VirginiaKey_wl       
-✔️ | 96hr_VirginiaKey_wl       
+✔️ | 96hr_VirginiaKey_wl 
+Inundation |      
 ✔️ | Ar_inundation_apr_12h    
 ✔️ | Ar_inundation_apr_24h    
 ✔️ | Ar_inundation_apr_48h    
@@ -120,19 +120,12 @@ Virginia |
 ✔️ | ar_inundation_oct_48h    
 ✔️ | ar_inundation_sep_12h    
 ✔️ | ar_inundation_sep_24h    
-✔️ | ar_inundation_sep_48h    
+✔️ | ar_inundation_sep_48h
+Surge |          
 ✔️ | ar_mlp_surge_12h         
 ✔️ | ar_mlp_surge_24h         
 ✔️ | ar_mlp_surge_48h         
-✔️ | ar_mlp_surge_72h         
-✔️ | CRON.log                 
-✔️ | magnolia_12              
-✔️ | magnolia_24              
-✔️ | magnolia_48              
-✔️ | magnolia_transform_12    
-✔️ | magnolia_transform_24    
-✔️ | magnolia_transform_48    
-❌ | MLP-OP                   
+✔️ | ar_mlp_surge_72h
 ✔️ | nj_mlp_surge_12h         
 ✔️ | nj_mlp_surge_24h         
 ✔️ | nj_mlp_surge_48h         
@@ -144,10 +137,22 @@ Virginia |
 ✔️ | rp_S2S_surge_12h         
 ✔️ | rp_S2S_surge_24h         
 ✔️ | rp_S2S_surge_48h         
-✔️ | rp_S2S_surge_72h         
+✔️ | rp_S2S_surge_72h   
+Magnolia |                               
+✔️ | magnolia_12              
+✔️ | magnolia_24              
+✔️ | magnolia_48              
+✔️ | magnolia_transform_12    
+✔️ | magnolia_transform_24    
+✔️ | magnolia_transform_48 
+MLP-OP |                 
+❌ | MLP-OP 
+ThermalRefuge | 
+✔️ | ThermalRefuge 
+Tests |                      
 ✔️ | test_AI                  
 ✔️ | test_AI_2.0              
-✔️ | ThermalRefuge            
+            
 
 # Magnolia
 
