@@ -5,7 +5,7 @@ Information and unique requirements for each model
  
 Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas.
 
-### Model
+
 
 | Model                   | Prediction Span | Description                                                                                         |
 |-------------------------|-----------------|-----------------------------------------------------------------------------------------------------|
@@ -33,7 +33,7 @@ The transform model must have a 1-minute offset after its corresponding magnolia
 Predicts the water level surges for the next 72 hours at Aransas Pass, North Jetty, Port Isabel, and Rockport.
 
 
-### Model
+
 
 | Location       | Model                    | Prediction Span |
 |----------------|--------------------------|-----------------|
@@ -63,7 +63,7 @@ Predicts the water level surges for the next 72 hours at Aransas Pass, North Jet
 Predicts 96 hours of water level data at Virginia Key, Florida. 
 
 
-### Model
+
 | Model                      | Prediction Span |
 |----------------------------|-----------------|
 | **12hr_VirginiaKey_wl**    | 12 hours        |
@@ -78,7 +78,7 @@ Predicts 96 hours of water level data at Virginia Key, Florida.
 
 ##  Inundation
 
-### Model
+
 
 | Month      | 12-hour Lead Time     | 24-hour Lead Time     | 48-hour Lead Time     |
 |------------|-----------------------|-----------------------|-----------------------|
@@ -101,7 +101,7 @@ Predicts 96 hours of water level data at Virginia Key, Florida.
 
 ##  MLP-OP
 
-### Model 
+ 
 *  MLP-OP
 
 Predicts 2 days of water temperature data at South Bird Island.
