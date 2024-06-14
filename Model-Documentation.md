@@ -1,7 +1,9 @@
 #Current Running Models
 
 ## Sherlock-Dev:
-- [x] Mercury
+Function | MySQL / MariaDB | PostgreSQL | SQLite
+:------------ | :-------------| :-------------| :-------------
+substr | :heavy_check_mark: |  :white_check_mark: | :heavy_check_mark:
 
 
 ## Sherlock-Prod:
