@@ -6,20 +6,14 @@ Information and unique requirements for each model
 Together, the magnolia and transform models predict water levels 48 hours into the future at Magnolia Beach, Texas.
 
 ### Models:
-* **magnolia_12**
-   * Predicts 7 hours
-* **magnolia_transform_12**
-   * Uses the previous 7 hours made by magnolia_12 to predict the remaining 5 hours, thereby predicting a total of 12 hours
-
-* **magnolia_24**
-   * Predicts 19 hours
-* **magnolia_transform_24**
-   *  Uses the previous 19 hours made by magnolia_24 to predict the remaining 5 hours, thereby predicting a total of 24 hours
-
-* **magnolia_48**
-   * Predicts 43 hours
-* **magnolia_transform_48**
-   * Uses the previous 43 hours made by magnolia_12 to predict the remaining 5 hours, thereby predicting a total of 48 hours
+| Model                   | Prediction Span | Description                                                                                         |
+|-------------------------|-----------------|-----------------------------------------------------------------------------------------------------|
+| **magnolia_12**         | 7 hours         | Predicts the water levels for the next 7 hours                                                      |
+| **magnolia_transform_12** | 12 hours        | Uses the previous 7 hours predicted by magnolia_12 to forecast the next 5 hours, making a total of 12 hours |
+| **magnolia_24**         | 19 hours        | Predicts the water levels for the next 19 hours                                                     |
+| **magnolia_transform_24** | 24 hours        | Uses the previous 19 hours predicted by magnolia_24 to forecast the next 5 hours, making a total of 24 hours |
+| **magnolia_48**         | 43 hours        | Predicts the water levels for the next 43 hours                                                     |
+| **magnolia_transform_48** | 48 hours        | Uses the previous 43 hours predicted by magnolia_48 to forecast the next 5 hours, making a total of 48 hours |
 
 
 
