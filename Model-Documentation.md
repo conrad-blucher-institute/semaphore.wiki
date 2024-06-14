@@ -78,7 +78,7 @@ Active          | Model
 
 Active          | Model                     
 :-------------- | :---------------------------
-Virginia|
+Virginia |
 :---------------------------------------------|
 ✔️ | 12hr_VirginiaKey_wl       
 ✔️ | 24hr_VirginiaKey_wl       
