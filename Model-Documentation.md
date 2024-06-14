@@ -6,8 +6,8 @@ Key:
 ## Sherlock-Dev:
 Active          | Model                         Active | Model
 :-------------- | :--------------------------- | :------------ | :-----------------
-Virginia |
-✔️ | 12hr_VirginiaKey_wl       
+Virginia |       |          |
+✔️ | 12hr_VirginiaKey_wl |        |      
 ✔️ | 24hr_VirginiaKey_wl       
 ✔️ | 48hr_VirginiaKey_wl       
 ✔️ | 72hr_VirginiaKey_wl       
