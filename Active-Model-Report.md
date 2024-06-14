@@ -2,7 +2,7 @@
 
 Key:
 ✔️ - Active
-❌ - Inactive
+❌ - Dormant
 
 ## Sherlock-Dev:
 
