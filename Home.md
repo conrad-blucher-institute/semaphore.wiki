@@ -1,1 +1,1 @@
-Welcome to the semaphore wiki!
+### Welcome to the semaphore wiki!
