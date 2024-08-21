@@ -5,6 +5,7 @@ Key:
 ❌ - Dormant
 
 ## Sherlock-Dev:
+Active Total = 57 (not counting test models)
 
 Active          | Model                        
 :-------------- | :--------------------------- 
@@ -87,6 +88,7 @@ Tests |
 ***
   
 ## Sherlock-Prod:
+Active Total = 55 (not counting test modesl)
                                         
 Active          | Model                     
 :-------------- | :---------------------------
