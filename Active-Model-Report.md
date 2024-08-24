@@ -138,20 +138,20 @@ Inundation |
 Surge |          
 ✔️ | ar_mlp_surge_12h         
 ✔️ | ar_mlp_surge_24h         
-❌ | ar_mlp_surge_48h         
-❌ | ar_mlp_surge_72h
+✔️ | ar_mlp_surge_48h         
+✔️ | ar_mlp_surge_72h
 ✔️ | nj_mlp_surge_12h         
 ✔️ | nj_mlp_surge_24h         
-❌ | nj_mlp_surge_48h         
-❌ | nj_mlp_surge_72h         
+✔️ | nj_mlp_surge_48h         
+✔️ | nj_mlp_surge_72h         
 ✔️ | pi_mlp_surge_12h         
 ✔️ | pi_mlp_surge_24h         
-❌ | pi_mlp_surge_48h         
-❌ | pi_mlp_surge_72h         
+✔️ | pi_mlp_surge_48h         
+✔️ | pi_mlp_surge_72h         
 ✔️ | rp_S2S_surge_12h         
 ✔️ | rp_S2S_surge_24h         
-❌ | rp_S2S_surge_48h         
-❌ | rp_S2S_surge_72h   
+✔️ | rp_S2S_surge_48h         
+✔️ | rp_S2S_surge_72h   
 Magnolia |                               
 ✔️ | magnolia_12              
 ✔️ | magnolia_24              
