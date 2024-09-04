@@ -40,6 +40,8 @@ NDFD GRIB2 files are available through both https and ftp at the following base 
 * ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/
 
 To obtain a file, we then construct the URL following this template:
+[NDFDSpreadsheet.xls](https://github.com/user-attachments/files/16871658/NDFDSpreadsheet.xls)
+
 `<base url><geagraphical sector><weather element classification><weather element file name>`
 
 For example, to download the wind speed direction for the southern plains, use the following link
