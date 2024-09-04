@@ -30,7 +30,7 @@ Each NDFD GRIB2 file contains the predictions for a single weather element for a
 
 Files are named base on the weather element they provide predictions for and have a '.bin' extension.  For example wind speed predictions are in a file named 'ds.wspd.bin'.
 
-Note that not all regions support all 3 folders.  The Southern Plains regions does support all three.  For a description and additional information of all weather elements, NDFD files and their contents and grids and sectors, see the attached spreadsheet.  To download the latest spreadsheet go to [NDFD Information Links](https://vlab.noaa.gov/web/mdl/ndfd-information-links) and scroll down to the NDFD Products and status section to see the link to download the spreadsheet.
+Note that not all regions support all 3 folders.  The Southern Plains regions does support all three.  For a description and additional information of all weather elements, NDFD files and their contents and grids and sectors, see [NDFDSpreadsheet.xls](https://github.com/user-attachments/files/16871658/NDFDSpreadsheet.xls).  To download the latest spreadsheet go to [NDFD Information Links](https://vlab.noaa.gov/web/mdl/ndfd-information-links) and scroll down to the NDFD Products and status section to see the link to download the spreadsheet.
 
 
 ### How to access the files
@@ -40,28 +40,28 @@ NDFD GRIB2 files are available through both https and ftp at the following base 
 * ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/
 
 To obtain a file, we then construct the URL following this template:
-[NDFDSpreadsheet.xls](https://github.com/user-attachments/files/16871658/NDFDSpreadsheet.xls)
 
 `<base url><geagraphical sector><weather element classification><weather element file name>`
 
 For example, to download the wind speed direction for the southern plains, use the following link
 
-`ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/DF.gr2/DC.ndfd/AR.splains/VP.001-003/ds.wspd.bin'
+ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/DF.gr2/DC.ndfd/AR.splains/VP.001-003/ds.wspd.bin
 
+---------
+
+_(*1)
+As far as we are able to tell, NDFD generates forecasts with different offsets during the first half of the hour compared to during the second half of the hour:_
+* _first half of the hour_:
+    - _reference time is at the top of the hour (e.g, 1500)_
+    - _time offset unit is hours, starts at 1 hour  and is in 1 hour increments.  so 1 hour, 2 hours, 3 hours, etc._
+* _second half of the hour_:
+    - _reference time is at the bottom of the hour (e.g, 1530)_
+    - _time offset unit is minutes, starts at 30 min (so the forecast is for the top of the hour) and is in 60 minutes increments.  so 30 min, 90 min, 150 min, etc._
+
+_(*2) It appears that the weather elements are classified into groups numbered from 001 to 450 and the files are grouped in folder corresponding to that classification.  So, for example, all weather elements that fall into the groups 001 to 003 are in the folder 'VP.001-003'._
+
+***
 
 # Operational SOAP and REST Services
 
 # Experimental SOAP and REST Services
-
-
-***
-
-_(*1) As far as we are able to tell, NDFD generates forecasts with different offsets during the first half of the hour compared to during the second half of the hour (see also sample files in the testData folder):
- -- first half of the hour:
-    - reference time is at the top of the hour (e.g, 1500)
-    - time offset unit is hours, starts at 1 hour  and is in 1 hour increments.  so 1 hour, 2 hours, 3 hours, etc.
- -- second half of the hour:
-    - reference time is at the bottom of the hour (e.g, 1530)
-    - time offset unit is minutes, starts at 30 min (so the forecast is for the top of the hour) and is in 60 minutes increments.  so 30 min, 90 min, 150 min, etc._
-
-_(*2) It appears that the weather elements are classified into groups numbered from 001 to 450 and the files are grouped in folder corresponding to that classification.  So, for example, all weather elements that fall into the groups 001 to 003 are in the folder 'VP.001-003'._
