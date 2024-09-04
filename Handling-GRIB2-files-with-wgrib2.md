@@ -95,6 +95,19 @@ this will spit out the default data from the 10th entry in the file.  An NDFD gr
 `
 Note that the reason we are getting multiple results is because we have  different lead times (and hence forecasted times). So wgrib2 returns the number of grid points per forecasted time, and in this case we they are all the same.
 
+### 3. Get the name of all weather elements (aka variables) predicted in the file
+
+` 
+$ wgrib2 20240904_214816_ds.wdir.bin.grib2 -var
+1:80:WDIR
+2:23879:WDIR
+3:48827:WDIR
+4:76240:WDIR
+5:105356:WDIR
+6:134980:WDIR
+7:161231:WDIR
+8:187200:WDIR
+`
 ## Getting specific data -- Examples
 
 ### get all entries in a file for a given set of GPS coordinates and get the reference time, forecasted time, and weather element name 
