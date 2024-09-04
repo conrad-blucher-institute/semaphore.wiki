@@ -98,6 +98,7 @@ Note that the reason we are getting multiple results is because we have  differe
 ### 3. Get the name of all weather elements (aka variables) predicted in the file
 
 ` $ wgrib2 20240904_214816_ds.wdir.bin.grib2 -var `
+
 ` 1:80:WDIR
 2:23879:WDIR
 3:48827:WDIR
