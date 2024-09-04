@@ -52,5 +52,7 @@ For example, to download the wind speed direction for the southern plains, use t
 # Experimental SOAP and REST Services
 
 
+***
+##Notes
 
 (*1) _It appears that the weather elements are classified into groups numbered from 001 to 450 and the files are grouped in folder corresponding to that classification.  So, for example, all weather elements that fall into the groups 001 to 003 are in the folder 'VP.001-003'._
