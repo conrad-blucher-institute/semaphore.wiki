@@ -65,7 +65,7 @@ wgrib2 also provide parameters to filter out or include the information returned
 
 When first working with a grib2 file generated from a new group, it is a good idea to run a few wgrib2 queries to get a feel for what the file contains.  Below are some examples of queries for that purpose.
 
-1. get one entry from the file
+### 1. get one entry from the file
 
 ` wgrip2 -V -d 10 myfile.grib2 `
 
@@ -80,6 +80,37 @@ this will spit out the default data from the 10th entry in the file.  An NDFD gr
 	LatSP -90.000000 LonSP 0.000000
 	North Pole (314 x 275) Dx 5079.406000 m Dy 5079.406000 m 
 `
+### 2. get the number of grid points in the file
+
+` $ wgrib2 20240904_214816_ds.wdir.bin.grib2 -npts
+1:80:npts=86350
+2:23879:npts=86350
+3:48827:npts=86350
+4:76240:npts=86350
+5:105356:npts=86350
+6:134980:npts=86350
+7:161231:npts=86350
+8:187200:npts=86350
+9:212835:npts=86350
+10:238142:npts=86350
+11:262081:npts=86350
+12:288219:npts=86350
+13:313896:npts=86350
+14:338063:npts=86350
+15:357632:npts=86350
+16:375789:npts=86350
+17:393950:npts=86350
+18:412641:npts=86350
+19:434085:npts=86350
+20:454878:npts=86350
+21:476824:npts=86350
+22:498872:npts=86350
+23:518912:npts=86350
+24:539015:npts=86350
+25:558947:npts=86350
+ 
+`
+Note that the reason we are getting 25 results is because we have 25 different lead times (and hence forecasted time). So wgrib2 returns the number of grid points per forecasted time, and in this case we there are all the same.
 
 ## Getting specific data -- Examples
 
