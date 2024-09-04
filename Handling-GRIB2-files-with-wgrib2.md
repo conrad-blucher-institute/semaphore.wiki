@@ -2,6 +2,13 @@ To handle grib2 files and extract data from them, you need one of the utility to
 
 wgrib2 is a console app.  You use it to execute queries against a grib2 encoded file.  To use wgrib2, you have to download the source code and compile it. This can be done both on Linux and Windows. However, if you are using Windows, we recommend using WSL on windows and compiling wgrib2 under that WSL instance.  Once you have wgrib2 compiled locally, you can use it from a terminal or invoke it from a script or program such as a python script.
 
+# Getting data out of a grib2 file
+
+wgrib2 works by giving it the path to a gib2 file (does not have to have the grib2 extension) and then passing it some parameters that specify the data you are looking for in the file. For example, the command:
+
+` wgrib2 myfile.grib2 -match ':TMP:|:TKE:' -lon -97.7000 30.283 `
+
+
 # Getting and compiling wgrib2
 
 _most of the steps in this section are from the WxGuy [this post](https://wxguy.in/posts/install-wgrib2-on-linux/) and [this post](https://gist.github.com/wxguy/945d18af773c2208a33a5e0429a4b813) and a little of [this post](https://www.cpc.ncep.noaa.gov/products/wesley/wgrib2/compile_questions.html) but the below are the steps I ran when installing and running wgrib2 on my linux-based laptop._
