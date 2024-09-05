@@ -13,14 +13,14 @@ The data from the generated forecasts are available through 5 different vehicles
 
 # GRIB2 Files
 
-### Geographical sectors
+## Geographical sectors
 
 NDFD GRIB2 files are organized by geographical sectors.  For the sectors relevant to South Texas see below (for up-to-date sector info see [NDFD geographical sectors](https://vlab.noaa.gov/web/mdl/ndfd-degrib-data-loc#what-are%C2%A0ndfd-sectors).  Each geographical sector has a dedicated folder (and thus URL) for the GRIB2 files.
 
 * Southern plains includes all of Texa (AR.splains) - URL segment : 'DF.gr2/DC.ndfd/AR.splains/'
 * Full CONUS (AR.conus) - URL segment: 'DF.gr2/DC.ndfd/AR.conus/'
 
-### Weather elements classification and file names
+## Weather elements classification and file names
 
 Each NDFD GRIB2 file contains the predictions for a single weather element for a given geographical sector. For example, the wind speed predictions are contained in a file named 'ds.wspd.bin'. NDFD GRIB2 files are further organized in folder based on lead times (and possibly other things? need to research more)_(*1)_. Most of the regions and weather elements, including the Southern Plains and basic weather elements such as air temp and wind data follow the below organization:
 
@@ -33,7 +33,7 @@ Files are named base on the weather element they provide predictions for and hav
 Note that not all regions support all 3 folders.  The Southern Plains regions does support all three.  For a description and additional information of all weather elements, NDFD files and their contents and grids and sectors, see [NDFDSpreadsheet.xls](https://github.com/user-attachments/files/16871658/NDFDSpreadsheet.xls).  To download the latest spreadsheet go to [NDFD Information Links](https://vlab.noaa.gov/web/mdl/ndfd-information-links) and scroll down to the NDFD Products and status section to see the link to download the spreadsheet.
 
 
-### How to access the files
+## How to access the files
 
 NDFD GRIB2 files are available through both https and ftp at the following base URL (for operational weather elements)_(*2)_:
 * https://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/
@@ -45,7 +45,9 @@ To obtain a file, we then construct the URL following this template:
 
 For example, to download the wind speed direction for the southern plains for lead times from 1 hour up to 54 or 72 hours, use the following link
 
-ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/DF.gr2/DC.ndfd/AR.splains/VP.001-003/ds.wspd.bin
+` ftp://tgftp.nws.noaa.gov/SL.us008001/ST.opnl/DF.gr2/DC.ndfd/AR.splains/VP.001-003/ds.wspd.bin `
+
+Note that the server is typically locked down when files are being uploaded so it is a good idea to schedule download enough minutes away from the top and bottom of the hour.
 
 ---------
 
