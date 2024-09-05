@@ -26,7 +26,7 @@ Each NDFD GRIB2 file contains the predictions for a single weather element for a
 
 * VP.001-003: contains files with lead times up to 54 or 72 hours (seem to vary depending on time of day and/or weather element 
 * VP.004-007: contains files with lead times past what the previous folder contains and typically up to 156 hours 
-* VP.008-450: contains files with lead times past what the previous folder contains and up to ??? (need to check on one of these files).  Very few weather elements have files in that folder.
+* VP.008-450: contains files with long range forecast typically 12 days and/or more.
 
 Files are named base on the weather element they provide predictions for and have a '.bin' extension.  For example wind speed predictions are in a file named 'ds.wspd.bin'.
 
