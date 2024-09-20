@@ -33,7 +33,7 @@ The transform models retrieve information from Semaphore's database to generate 
 
 06/07/2024: We have decided to switch the input datum to D2W in preparation for visualization. The initial data that will be compared with the Magnolia predictions now exclusively use D2W datums instead of MLLW.
 
-09/06/2024: Discovered that the magnolia model trained on data that was alternating in descending and ascending order. Semaphore only sends data in ascending order. The magnolia models have now been retrained and the h5 files have been replaced.
+09/06/2024: Discovered that the magnolia models trained on data that was alternating in descending and ascending order. Semaphore only sends data in ascending order. The magnolia models have now been retrained and the h5 files have been replaced.
   
 ***
 
