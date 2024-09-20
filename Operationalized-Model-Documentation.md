@@ -126,6 +126,8 @@ This single model can predict 2 days of water temperature data at South Bird Isl
 06/02/2024: Reactivated as Packery Channel has been reinstated
 
 08/02/2024: Requests from lighthouse were unsuccessful. This affected predictions for MLP-OP. On 08/02/2024 we fixed the lighthouse issue by changing the request url to use https instead of http.
+
+09/20/2024: Updated the dspec version to 2.0. Allowing postprocess calls and interpolation.
 ***
 
 ## Thermal Refuge
