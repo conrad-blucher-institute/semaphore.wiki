@@ -33,6 +33,8 @@ The transform models retrieve information from Semaphore's database to generate 
 
 06/07/2024: We have decided to switch the input datum to D2W in preparation for visualization. The initial data that will be compared with the Magnolia predictions now exclusively use D2W datums instead of MLLW.
 
+08/02/2024: Requests from lighthouse were unsuccessful. This affected predictions for Magnolia. On 08/02/2024 we fixed the lighthouse issue by changing the request url to use https instead of http.
+
 09/06/2024: Discovered that the magnolia models trained on data that was alternating in descending and ascending order. Semaphore only sends data in ascending order. The magnolia models have now been retrained and the h5 files have been replaced.
   
 ***
@@ -120,6 +122,10 @@ This single model can predict 2 days of water temperature data at South Bird Isl
 
 ### Documentation:
 06/05/2024: Deactivated temporarily due to the temporary deactivation of the Packery Channel station.
+
+06/02/2024: Reactivated as Packery Channel has been reinstated
+
+08/02/2024: Requests from lighthouse were unsuccessful. This affected predictions for MLP-OP. On 08/02/2024 we fixed the lighthouse issue by changing the request url to use https instead of http.
 ***
 
 ## Thermal Refuge
@@ -128,4 +134,8 @@ This single model predicts the current water temperature in the Laguna Madre can
 
 ### Model
 * ThermalRefuge
+
+
+### Documentation:
+08/02/2024: Requests from lighthouse were unsuccessful. This affected predictions for Thermal Refuge. On 08/02/2024 we fixed the lighthouse issue by changing the request url to use https instead of http.
 
