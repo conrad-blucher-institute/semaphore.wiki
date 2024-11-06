@@ -24,7 +24,7 @@ NDFD GRIB2 files are organized by geographical sectors.  For the sectors relevan
 
 Each NDFD GRIB2 file contains the predictions for a single weather element for a given geographical sector. For example, the wind speed predictions are contained in a file named 'ds.wspd.bin'. NDFD GRIB2 files are further organized in folder based on lead times (and possibly other things? need to research more)_(*1)_. Most of the regions and weather elements, including the Southern Plains and basic weather elements such as air temp and wind data follow the below organization:
 
-* VP.001-003: contains files with lead times up to 54 or 72 hours (seem to vary depending on time of day and/or weather element 
+* VP.001-003: contains files with lead times up to 54 or 72 hours (seem to vary depending on time of day and/or weather element) 
 * VP.004-007: contains files with lead times past what the previous folder contains and typically up to 156 hours 
 * VP.008-450: contains files with long range forecast typically 12 days and/or more.
 
@@ -49,6 +49,14 @@ For example, to download the wind speed direction for the southern plains for le
 
 Note that the server is typically locked down when files are being uploaded so it is a good idea to schedule download enough minutes away from the top and bottom of the hour.
 
+## File update schedule
+
+Files are updated on the FTP server regularly but the schedule seem to vary by variable and lead time.  Here's what we have witnessed/experienced so far.
+
+### Air temperature:
+
+1. For predictions from 1 to 55 hours (provides predictions at 3 hours interval, so lead times are 1h, 4h, 7h, etc.):  file is uploaded every hour, about 10 minutes before the hour.
+2. For predictions from 66 to 156 hours (provides predictions at 6 hours interval, so lead times are 66h, 72h, 78h, etc.): file is uploaded every ? hours, 5 minutes passed the bottom of the hour.
 
 ## Notes to clean up
 
