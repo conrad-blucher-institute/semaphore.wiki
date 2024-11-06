@@ -49,6 +49,26 @@ For example, to download the wind speed direction for the southern plains for le
 
 Note that the server is typically locked down when files are being uploaded so it is a good idea to schedule download enough minutes away from the top and bottom of the hour.
 
+
+## Notes to clean up
+
+Getting data out of the files with wgrib2.  Because of the way the files are organized on the ndfd server, each file contains predictions for only one series (e.g., air temp, wind dir, etc.).  So it's not necessary to ask for the variable or restrict the search to that variable but it is good practice to do so.  So getting the data out of an air temp prediction file would look like this:
+
+> wgrib2 ds.temp2.bin -match ':TMP' -T -ftime -var -lon -97.31286 27.46767
+
+-T gets you the prediction time and -ftime gets you the lead time (the example is for the sbib location - or close to it).  The above command would get you results like the below:
+
+`~/ndfd_downloads$ wgrib2 ds.temp1.bin -match ':TMP' -T -ftime -var -lon -97.31286 27.46767`  
+` 1:80:D=20241106170000:1 hour fcst:TMP:lon=262.685591,lat=27.451409,val=298.1`   
+` 2:48268:D=20241106170000:4 hour fcst:TMP:lon=262.685591,lat=27.451409,val=298.7`   
+` 3:96417:D=20241106170000:7 hour fcst:TMP:lon=262.685591,lat=27.451409,val=297.6`   
+` 4:144232:D=20241106170000:10 hour fcst:TMP:lon=262.685591,lat=27.451409,val=297.6`   
+` 5:190215:D=20241106170000:13 hour fcst:TMP:lon=262.685591,lat=27.451409,val=297.6`   
+` 6:235625:D=20241106170000:16 hour fcst:TMP:lon=262.685591,lat=27.451409,val=297`   
+` 7:280801:D=20241106170000:19 hour fcst:TMP:lon=262.685591,lat=27.451409,val=297`   
+` 8:325262:D=20241106170000:22 hour fcst:TMP:lon=262.685591,lat=27.451409,val=299.3`   
+` 9:370213:D=20241106170000:25 hour fcst:TMP:lon=262.685591,lat=27.451409,val=300.9`   
+` ...    
 ---------
 
 _(*1)
