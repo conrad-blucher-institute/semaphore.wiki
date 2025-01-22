@@ -10,7 +10,8 @@
    * Friday 1:30 PM - 2:00 PM
 * Ops Weekly Meeting: A meeting with our advisors to go over what was done that week and discuss blocks and future plans. 
    * Friday 2:00 PM - 3:30 PM
-* Stand Up Meetings: 
+* Stand Up Meetings: Meetings to keep each other on track throughout the week!
+   * Tuesday and Thursday 9:00 AM - 9:20 AM 
 
 ## Dev Practices
 * A ticket that requires code is finished with a PR (Pull Request). PR's need two reviews from other developers before being merged. 
