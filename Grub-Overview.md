@@ -34,7 +34,7 @@ The goal of Grub is to address these 2 issues by doing the following things:
 # High Level Design
 ![image](https://github.com/user-attachments/assets/4337cd5b-45d3-47a0-9bed-61fb0a921cea)
 
-#Future enhancement
+# Future enhancement
 
 In the future, Grub could make it possible for systems like Semaphore to trigger model runs based on availability of new data instead of on schedule.In this scenario, scheduling would be left completely up to Grub to refresh its data.
 
