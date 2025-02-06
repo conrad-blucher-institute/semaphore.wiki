@@ -32,6 +32,7 @@ This is used by Semaphore to handle the output of a given model.
 * `series`: A name for the prediction. (ex: pWaterTmp) (NOTE:: Series should start with `p` if they are predictions or `d` if they are actuals.)
 * `location`: A location keyword for this prediction.
 * `unit`: The unit this prediction is stored as, should always be metric.
+* `datum`: (optional) The datum of the data, only required for things that have datums. (NA is used otherwise)
 
 ### Dependent Series
 Dependent series is an array of dependent series. It explains to semaphore what raw data needs to be found and where to find it.
@@ -40,6 +41,7 @@ Dependent series is an array of dependent series. It explains to semaphore what 
 * `source`: The data source keyword for the data ingestion source.
 * `series`: The name of the series needing to be ingested. (NOTE:: Series should start with `p` if they are predictions or `d` if they are actuals.)
 * `unit`: The unit this prediction is stored as, should always be metric.
+* `datum`: (optional) The datum of the data, only required for things that have datums. (NA is used otherwise)
 * `interval`: (int) How long, in seconds between each data point within the requested time. (Ex. hourly data = 3600, six minuet data = 360)
 * `range`: [int, int] The range is used to determine the time range in which to request the data. When semaphore is called it will take the reference time, interval, and range, and build a toTime and fromTime, requesting data between that.
     * toTime = refTime + (range[0] * interval)
