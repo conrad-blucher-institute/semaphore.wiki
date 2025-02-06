@@ -55,14 +55,14 @@ A post process call calls a post process class which will take dependent series,
     * <--- (key_name : dependantSeries_outKey) Key value pairs mapping data as inputs to the class. (Ex. "targetDirection_inKey":"VK_WDIR_25")
     * <--- (key_name : dependantSeries_outKey) Key value pairs mapping a keyword for the result of the post processing class. The class wont edit the input data, instead it will always export the altered data as its own series. Here you give that output its own key so it can be referenced in other post processing class or in vectorOrder. (Ex. "x_comp_outKey": "x_VK_WNDCMP_25",)
 
-### vectorOrder
+### Vector Order
 The vector order section will construct the input vector to be fed into the model. This means referencing dependent or post processed data, casting that data to the correct type, and indexing the right amount of that data.
 * `key`: The out key of the dependent series data or post process data.
 * `dType`: The data type to cast the data to. Before this the data will always be a string. (Ex. float)
 * `indexes`: (optional) [int, int] This lets you index a range of data from the series. This is optional, and if not provided the whole of the data will be appended to the input vector.
 
 
-### dataIntegrityCall
+### Data Integrity Call
 A data integrity call chooses which data integrity class to invoke and any arguments it needs. Required information is dependent on what data integrity class you are invoking but generally they will look something like this:
 * `call`: The keyword reference for a data integrity class. (This is the name of the class file)
 * `args`: Arguments to pass to the class.
