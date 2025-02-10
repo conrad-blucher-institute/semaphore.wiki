@@ -10,13 +10,13 @@ This page documents common commands used in Semaphore. The following steps shoul
 * Deploy the new containers: `docker compose up -d`
 
 ## Database Migration
-Step 1: Start the docker containers
+*  Start the docker containers
 
-Step 2: Create database migration and change  target version        
+* Create database migration and change target version        
 
-Step 3: `docker exec semaphore-core python3 ./tools/migrate_db.py`
+*  `docker exec semaphore-core python3 ./tools/migrate_db.py`
 
-Step 4: Check the database to ensure the database version was changed and what you intended to add was added
+*  Check the database to ensure the database version was changed and what you intended to add was added
 
 ## Unit Tests
 We use the library Pytest to create tests for specific sections of Semaphore. 
