@@ -23,7 +23,7 @@ The metadata section is at the beginning of a DSPEC. It is used to detail inform
 Timing info is used by the scheduler to determine when/if the model should be run.
 * `active`: (bool) This is a kill switch for a given model it tells the scheduler to schedule it or not.
 * `offset`: (int) An offset in seconds off of the interval to run the model. This is used to run a model 20 minutes off the hour for example. This is used to give dependent APIs time to update before semaphore calls on them.
-* `interval`: (int) An interval in seconds to determine how often to run the model. (Ex. 3600 would mean to run the model ever hour)
+* `interval`: (int) An interval in seconds to determine how often to run the model. (Ex. 3600 would mean to run the model every hour)
 
 ### Output Info
 This is used by Semaphore to handle the output of a given model.
