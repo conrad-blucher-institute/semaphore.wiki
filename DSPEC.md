@@ -1,5 +1,5 @@
 # DSPEC Guide
-DSPEC stands for **D**ata **SPEC**ification. It fully describes the data pipeline for a given model. Any information about a model (excluding architecture, weights, and structure) should be contained within the given models DSPEC. Semaphore is designed to ingest DSPECs to run a model. Over Seamphores development there has been more than one specification, because these specifications are backwards compatible only the latest will be detailed here.
+DSPEC stands for **D**ata **SPEC**ification. It fully describes the data pipeline for a given model. Any information about a model (excluding architecture, weights, and structure) should be contained within the given models DSPEC. Semaphore is designed to ingest DSPECs to run a model. Over Semaphore development there has been more than one specification, because these specifications are backwards compatible only the latest will be detailed here.
 
 
 ## DSPEC structure
