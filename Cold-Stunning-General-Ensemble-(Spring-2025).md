@@ -1,3 +1,12 @@
+## Term Definitions
+* model = single H5 file that predicts a value for a given location and a given lead time
+* model family = a group of models for the same location across multiple lead times and the same prediction series (Ex. All temperature predictions for Laguna Madre across different lead times, all water level for Virginia Key across lead times).
+* model multirun, model forecast array, single origin ensemble, single lead time ensemble =  A group of predictions for the same location and same lead time with variable inputs for a single H5 file. 
+* model __ family, multi lead time ensemble =  A group of predictions for the same location across multiple lead times with variable inputs for each lead time (spaghetti graph).
+* = a group of predictions for a model family where we get one prediction per lead time in the group from a single input vector (one line on a time series graph).
+* = a group of predictions for a model where we get multiple predictions for one lead time (range graph).
+ 
+
 ## General Ensemble Requirements
 * Running a single Cold Stunning model per lead time.
 * Running each model over multiple The Weather Company Predictions.
