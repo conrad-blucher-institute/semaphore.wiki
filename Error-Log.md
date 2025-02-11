@@ -1,4 +1,4 @@
-This page documents common errors for Semaphore developers.
+This page documents common errors for Semaphore developers. Make sure that the most recent error fix is inserted at the beginning of the list.
 
 ## ModuleNotFoundError: No module named *ingestion class name* in DI_Classes
 This error commonly occurs when unit testing. This error appears because Python is unable to find the file you are attempting to test. 
