@@ -1,10 +1,9 @@
 ## Term Definitions
 * model = single H5 file that predicts a value for a given location and a given lead time
 * model family = a group of models for the same location across multiple lead times and the same prediction series (Ex. All temperature predictions for Laguna Madre across different lead times, all water level for Virginia Key across lead times).
-* single lead time ensemble =  A group of predictions for the same location and same lead time with variable inputs for a single H5 file. 
+* ensemble lead time slice = a group of predictions for a model where we get multiple predictions for one lead time (range graph) 
 * multi lead time ensemble = A group of predictions for the same location across multiple lead times with variable inputs for each lead time (spaghetti graph).
 * ensemble input slice = a group of predictions for a model family where we get one prediction per lead time in the group from a single input vector (one line on a time series graph).
-* ensemble lead time slice = a group of predictions for a model where we get multiple predictions for one lead time (range graph).
  
 
 ## General Ensemble Requirements
