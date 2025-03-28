@@ -23,3 +23,5 @@ We use the library Pytest to create tests for specific sections of Semaphore.
 Run a command: python -m pytest -s *path to file*
 
 for example, `python -m pytest -s  src/tests/IntegrationTests/test_HOHONU.py`
+
+To test all at once: `docker exec semaphore-core python3 -m pytest -s`
