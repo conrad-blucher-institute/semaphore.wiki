@@ -2,7 +2,7 @@
 This page documents common commands used in Semaphore. The following steps should be implemented **after** following the instructions in the `README.md`.
 
 ## Run a Model or Multiple Models
-`docker exec semaphore-core python3 src/semaphoreRunner.py -d ./Surge/North_Jetty/nj_mlp_surge_48h_pred.json ./Surge/North_Jetty/nj_mlp_surge_72h_pred.json`
+`docker exec semaphore-core python3 src/semaphoreRunner.py -d ./data/dspec/Surge/North_Jetty/nj_mlp_surge_48h_pred.json ./data/dspec//Surge/North_Jetty/nj_mlp_surge_72h_pred.json`
 
 ## Build Docker Containers (Must re-build containers if you make changes to the code)
 * Remove the existing running containers: `docker compose down`
