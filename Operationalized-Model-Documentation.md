@@ -9,12 +9,33 @@
 | Model                   | Prediction Span |
 |-------------------------|-----------------|
 | **Bird-Island_Water-Temperature_3hr**         | 3 hours |
-| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
-| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
-| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
-| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+| **Bird-Island_Water-Temperature_6hr**         | 6 hours |
+| **Bird-Island_Water-Temperature_12hr**         | 12 hours |
+| **Bird-Island_Water-Temperature_18hr**         | 18 hours |
+| **Bird-Island_Water-Temperature_24hr**         | 24 hours |
+| **Bird-Island_Water-Temperature_30hr**         | 30 hours |
+| **Bird-Island_Water-Temperature_36hr**         | 36 hours |
+| **Bird-Island_Water-Temperature_42hr**         | 42 hours |
+| **Bird-Island_Water-Temperature_48hr**         | 48 hours |
+| **Bird-Island_Water-Temperature_54hr**         | 54 hours |
+| **Bird-Island_Water-Temperature_60hr**         | 60 hours |
+| **Bird-Island_Water-Temperature_66hr**         | 66 hours |
+| **Bird-Island_Water-Temperature_72hr**         | 72 hours |
+| **Bird-Island_Water-Temperature_78hr**         | 78 hours |
+| **Bird-Island_Water-Temperature_84hr**         | 84 hours |
+| **Bird-Island_Water-Temperature_90hr**         | 90 hours |
+| **Bird-Island_Water-Temperature_96hr**         | 96 hours |
+| **Bird-Island_Water-Temperature_102hr**         | 102 hours |
+| **Bird-Island_Water-Temperature_108hr**         | 108 hours |
+| **Bird-Island_Water-Temperature_114hr**         | 114 hours |
+| **Bird-Island_Water-Temperature_120hr**         | 120 hours |
 
+### Special Requirements:
+- The models are based of NDFD data which has a 30 second delay when called to prevent semaphore from spamming NDFD.
+- The models are have a 10 minuet offset to allow time for NDFD data to be updated before being called.
 
+## Documentation
+---
 
 ##  Magnolia
  
