@@ -2,6 +2,20 @@
 # Model Documentation
  Each model deployed on Semaphore comes with unique requirements and specifications tailored to optimize its performance and accuracy in forecasting.
 
+## South Bird Island Water Temperature (Cold Stunning Models)
+
+21 models prediction water temperature for South Bird Island at varying leadtimes.
+
+| Model                   | Prediction Span |
+|-------------------------|-----------------|
+| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+| **Bird-Island_Water-Temperature_3hr**         | 3 hours |
+
+
+
 ##  Magnolia
  
 Together, the magnolia and transform models predict water levels 48 hours at Magnolia Beach, Texas.
