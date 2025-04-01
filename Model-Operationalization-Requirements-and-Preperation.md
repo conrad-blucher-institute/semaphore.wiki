@@ -6,10 +6,12 @@ To work with our team in operationalizing AI models, models must adhere to the f
 
 The naming format should be:
 
-**`Location_Series_Leadtime.h5`**
+**`architectureAcronym_location_series_leadtime.h5`**
 
-- **Example**: `Virginia-Key_Water-Level_12hr.h5`
+- **Example**: `Virginia-Key_Water-Level_12hr.h5` *
+- **Example**: `MRE_Bird-Island_Water-Temperature_3hr`
 
+*Notice that architecture acronym is optional. 
 This format helps us accurately identify the model’s location, data series, and lead time.
 
 ## Data Input Requirements
