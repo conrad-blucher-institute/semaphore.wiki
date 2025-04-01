@@ -14,7 +14,7 @@ The naming format should be:
 *Notice that architecture acronym is optional. 
 This format helps us accurately identify the model’s location, data series, and lead time.
 
-**NOTE:: Due to being stored in the Database the model name has a (**50 Character Limit**)
+**NOTE:: Due to being stored in the Database the model name has a **(50 Character Limit)**
 
 ## Data Input Requirements
 
