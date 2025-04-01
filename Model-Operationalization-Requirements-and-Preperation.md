@@ -2,7 +2,7 @@
 
 To work with our team in operationalizing AI models, models must adhere to the following requirements.
 
-## Model Naming Convention (50 Character Limit)
+## Model Naming Convention
 
 The naming format should be:
 
@@ -13,6 +13,8 @@ The naming format should be:
 
 *Notice that architecture acronym is optional. 
 This format helps us accurately identify the model’s location, data series, and lead time.
+
+**NOTE:: Due to being stored in the Database the model name has a (**50 Character Limit**)
 
 ## Data Input Requirements
 
