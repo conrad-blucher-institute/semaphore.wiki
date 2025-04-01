@@ -2,7 +2,7 @@
 
 To work with our team in operationalizing AI models, models must adhere to the following requirements.
 
-## Model Naming Convention
+## Model Naming Convention (50 Character Limit)
 
 The naming format should be:
 
