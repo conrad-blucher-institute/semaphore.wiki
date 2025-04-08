@@ -30,12 +30,48 @@
 | **Bird-Island_Water-Temperature_114hr**         | 114 hours |
 | **Bird-Island_Water-Temperature_120hr**         | 120 hours |
 
-### Special Requirements:
+## Special Requirements:
 - The models are based of NDFD data which has a 30 second delay when called to prevent semaphore from spamming NDFD.
 - The models are have a 10 minuet offset to allow time for NDFD data to be updated before being called.
 
-### Documentation
-- 
+## Documentation
+### Models Purpose and Goal
+The purpose of the model is to predict water temperature in the Laguna Madre. The modelers know from past measurements that the water temperature is very homogeneous across the Laguna Madre and so they only need to predict it for a single location. One location for which we can get good measurements and predictions is South Bird Island Basin in Padre Island National Seashore, and so that this the location for which we want to generate predictions. 
+
+These water temperature predictions are being made with the primary goal of warning stakeholders of cold stunning events. Cold stunning is a condition in which sea turtles become very weak and inactive from exposure to cold temperatures. It generally occurs when water temperatures fall below 50˚F (10˚C) where sea turtles are present. Cold stunned turtles become lethargic and are eventually unable to swim. By predicting ahead of time when these cold stunning events will occur, it is possible for the modelers stakeholders to prepare for these events and reduce fatalities. 
+
+### Models Lead times
+6h, 12h, 18h, 24h, 36h, 48h, 60h, 72h, 84h, 96h, 120h 
+
+### Training Data
+The models are trained the models with past measurements from 2011 to current day from Lighthouse stations collecting air and water temperature on an hourly basis. The measurements are taken from a South Bird Island station and any missing data is gap filled using other lighthouse stations in the area, starting with another South Bird Island sensor, then Packery Channel, finally using linear interpolation if there are still missing values. 
+
+### Inputs
+
+All models use the same inputs but over a different time range as described below:
+
+1. Air temperature measurement: 
+* Units: Celsius 
+* Source: South Bird Island Lighthouse Station (station number)
+* Interval: Hourly
+* Range: 24 hours of past data (including the now time)
+* Location: South Bird Island
+2. Water temperature measurement:
+* Units: Celsius 
+* Source: South Bird Island Lighthouse Station (station number)
+* Interval: Hourly
+* Range: 24 hours of past data (including the now time))
+* Location: South Bird Island
+3. Air temperature predictions:
+* Units: Celsius 
+* Source: NDFD
+* Interval: Hourly (Might change)
+* Range: Leadtime + 6h of predictions (including the now time))
+* Location: South Bird Island
+
+### Outputs
+
+All models generate a single output value representing the forecasted water temperature in Celsius degrees.
 
 ***
 
