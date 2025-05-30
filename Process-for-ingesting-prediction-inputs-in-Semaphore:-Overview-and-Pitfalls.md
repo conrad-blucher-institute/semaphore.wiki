@@ -4,7 +4,7 @@ A model run in Semaphore consists of obtaining and formatting input parameters f
 
 * **Reference time/ prediction time**:  this is the date and time at which the prediction is made.
 * **Lead time**: this is the interval of time between the reference time and the time for which the prediction is made.  For example, a lead time of 6 hours means that the prediction is for 6 hours from the reference time.
-* **Verification time**:  this is the time for which the prediction is made. It is called this way because it is the time at which we can verify the prediction (when we reach this time, we can take a measurement and _verify_ whether the prediction was correct.
+* **Verification time**:  this is the time for which the prediction is made. It is called this way because it is the time at which we can verify the prediction (when we reach this time, we can take a measurement and verify whether the prediction was correct).
 
 Obviously, if we know 2 of these time variables, we can compute the third one:  Verification Time = Reference Time + Lead Time.
 
