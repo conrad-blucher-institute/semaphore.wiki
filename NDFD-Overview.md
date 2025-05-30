@@ -92,6 +92,12 @@ _(*2) There is also an experimental server that is not included in this document
 
 ***
 
-# Operational SOAP and REST Services
+# SOAP and REST Services
 
-# Experimental SOAP and REST Services
+The web service can be accessed via SOAP or by REST.  It can be somewhat frustrating to find information about these (links on the various government websites tend to point to each other in a seemingly endless circles) so here are a few useful links.
+
+1. SOAP client: https://graphical.weather.gov/xml/SOAP_server/ndfdXML.htm.  This soap client is somewhat useful to see the kind of results is returned by the service but note that it does not call the service directly so it is not useful to see the actual call to the service. It provides a UI to select the parameters of the call and then post the parameters back to itself and makes the calls server-side not client-side.
+
+2. REST Service information: https://digital.weather.gov/xml/rest.php
+
+3. 
