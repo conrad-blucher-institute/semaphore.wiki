@@ -61,7 +61,7 @@ Files are updated on the FTP server regularly but the schedule seem to vary by v
 ### Air temperature:
 
 1. For predictions from 1 to 55 hours (provides predictions at 3 hours interval, so lead times are 1h, 4h, 7h, etc.):  file is uploaded every hour, about 10 minutes before the hour.
-2. For predictions from 66 to 156 hours (provides predictions at 6 hours interval, so lead times are 66h, 72h, 78h, etc.): file is uploaded every ? hours, 5 minutes passed the bottom of the hour.
+2. For predictions from 66 to 156 hours (provides predictions at 6 hours interval, so lead times are 66h, 72h, 78h, etc.): file is uploaded every 6 hours (more specifically, they are issued at 00, 06, 12, 18, and 22 UTC), 5 minutes passed the bottom of the hour.
 
 # Notes to clean up
 
