@@ -1,6 +1,6 @@
 # What is input ingestion?
 
-A model run in Semaphore consists of obtaining and formatting input parameters for a model, invoking Tensor Flow (or other engine) for a given h5 files and the formatted set of input parameters, and recording the output of the run.  Most model will require some inputs to be prediction data.  Prediction data have a reference time (or prediction time), lead time, and verification time.
+A model run in Semaphore consists of obtaining and formatting input parameters for a model, invoking Tensor Flow (or other engine) with a given weight file (e.g., h5 for Tensor Flow) and the formatted set of input parameters, and recording the output of the run.  Most models will require some inputs to be prediction data.  Prediction data have a reference time (or prediction time), lead time, and verification time.
 
 * **Reference time/ prediction time**:  this is the date and time at which the prediction is made.
 * **Lead time**: this is the interval of time between the reference time and the time for which the prediction is made.  For example, a lead time of 6 hours means that the prediction is for 6 hours from the reference time.
