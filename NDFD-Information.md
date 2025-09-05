@@ -17,7 +17,7 @@ _Note that a lot of this information is based on a [2003 slide deck presentation
 
 # GRIB2 Files Overview
 
-The mosaics described above are extracted from the database and encoded into GRIB2 formatted files. These files typically contain detailed information _about_ the predictions in addition to the predictions themselves. For example, they typically contain reference times (aka prediction times) and lead times, data that is not available through the various API that return NDFD data. The files are available via http and ftp and organized based on several characteristics: geographical sectors, lead times, and variables.
+The mosaics described above are extracted from the database and encoded into GRIB2 formatted files. These files typically contain detailed information _about_ the predictions in addition to the predictions themselves. For example, they typically contain reference times (aka prediction times) and lead times, data that is not always readily available through the various API that return NDFD data. The files are available via http and ftp and organized based on several characteristics: geographical sectors, lead times, and variables.
 
 ## Geographical sectors
 
@@ -30,13 +30,23 @@ NDFD GRIB2 files are organized by geographical sectors.  For the sectors relevan
 
 Each NDFD GRIB2 file contains the predictions for a single weather element for a given geographical sector. For example, the wind speed predictions are contained in a file named 'ds.wspd.bin'. NDFD GRIB2 files are further organized in folder based on lead times (and possibly other things? need to research more)_(*1)_. Most of the regions and weather elements, including the Southern Plains and basic weather elements such as air temp and wind data follow the below organization:
 
-* VP.001-003: contains files with lead times up to 54 or 72 hours (seem to vary depending on time of day and/or weather element) 
-* VP.004-007: contains files with lead times past what the previous folder contains and typically up to 156 hours 
+* VP.001-003: contains files with lead times up to 54 or 72 hours (seem to vary depending on time of day and/or weather element) - predictions in these files are usually made with an interval of 3 hours between verification times
+* VP.004-007: contains files with lead times past what the previous folder contains and typically up to 156 hours with an interval of 6 hours between verification times.
 * VP.008-450: contains files with long range forecast typically 12 days and/or more.
 
 Files are named base on the weather element they provide predictions for and have a '.bin' extension.  For example wind speed predictions are in a file named 'ds.wspd.bin'.
 
 Note that not all regions support all 3 folders.  The Southern Plains regions does support all three.  For a description and additional information of all weather elements, NDFD files and their contents and grids and sectors, see [NDFDSpreadsheet.xls](https://github.com/user-attachments/files/16871658/NDFDSpreadsheet.xls).  To download the latest spreadsheet go to [NDFD Information Links](https://vlab.noaa.gov/web/mdl/ndfd-information-links) and scroll down to the NDFD Products and status section to see the link to download the spreadsheet.
+
+Also, note that in some cases, it can look like there is a gap in the lead time between folders.  For example, the last lead time in the  folder VP.001-003 may end with the following record:
+
+`19:798042:D=20250905160000:56 hour fcst:TMP:lon=262.685591,lat=27.451409,val=303.1`
+
+while the first record in the VP.004-007 folder may be the following:
+
+`1:80:D=20250905120000:66 hour fcst:TMP:lon=262.685591,lat=27.451409,val=301.5
+
+There isn't a gap for in the forecast because the last record in the first file has a generated time of 17:00 while the first record in the second file has a generated time of 12:00, and starting at 56 hours lead time, the predictions are only generated for an interval of 6 hours between verification times.
 
 # Accessing GRIB2 files
 
