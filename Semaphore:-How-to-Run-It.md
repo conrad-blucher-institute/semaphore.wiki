@@ -5,9 +5,7 @@ This page documents common commands used in Semaphore. The following steps shoul
 `docker exec semaphore-core python3 src/semaphoreRunner.py -d ./data/dspec/Surge/North_Jetty/nj_mlp_surge_48h_pred.json ./data/dspec//Surge/North_Jetty/nj_mlp_surge_72h_pred.json`
 
 ## Build Docker Containers (Must re-build containers if you make changes to the code)
-* Remove the existing running containers: `docker compose down`
-* Build the image for the new containers: `docker compose build`
-* Deploy the new containers: `docker compose up -d`
+* docker compose up --build -d
 
 ## Database Migration
 *  Start the docker containers
