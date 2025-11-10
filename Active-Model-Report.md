@@ -4,7 +4,7 @@ Total Models: 97
 Key:
 ✔️ - Running Successfully
 
-⚠️ - Active, but Consistently Failing
+⚠️ - Active, but Consistantly Failing
 
 ❌ - Dormant
 
