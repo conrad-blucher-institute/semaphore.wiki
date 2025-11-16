@@ -21,8 +21,8 @@ This page documents common commands used in Semaphore. The following steps shoul
 
 ## Unit Tests
 We use the library Pytest to create tests for specific sections of Semaphore. 
-Run a command: python -m pytest -s *path to file*
+Run a command: docker exec semaphore-core python -m pytest -s *path to file*
 
-for example, `python -m pytest -s  src/tests/IntegrationTests/test_HOHONU.py`
+for example, `docker exec semaphore-core python -m pytest -s  src/tests/IntegrationTests/test_HOHONU.py`
 
 To test all at once: `docker exec semaphore-core python3 -m pytest -s`
