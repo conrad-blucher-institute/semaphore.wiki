@@ -124,7 +124,28 @@ Some other considerations for this implementation are:
 * what to do with meta data? We only want to pickle data only since pickling is a costly operation
 * can a second outputs table be made to support more complex outputs while keeping the old outputs table? This would allow current models to function as is.
 
+# Visualizations
 
+### Fan/Ribbon Graph
+This graph will have 
+* 1 line that traces the median of all verified times. That is, the median of the 10,000 outputs per verified time. 
+* a light-colored ribbon around the 5th/95th percentiles
+* a dark-colored ribbon around the 25th/75th percentiles 
+* a potential NDFD predictions line
+These metrics are computed over the 10,000 values for a single verified time
+
+### Box Plot
+This graph will have a box plot composed of
+* the median
+* a box around the 25th/75th percentiles
+* fences stretching to the min and max
+These metrics are computed over the 10,000 values for a single verified time
+
+### TWC Spaghetti Graph
+This graph will have 100 lines for the median of each of the 100 input vectors across all verified times.
+
+### Optional Model Member Spaghetti Graph
+This graph will have 10 lines where each line represents the median of all outputs for a single member. 
 # Other
 
 ### References 
