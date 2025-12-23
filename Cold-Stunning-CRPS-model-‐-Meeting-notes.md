@@ -14,7 +14,7 @@ The equations and variables for inputs, outputs, models, and lead times are show
 
 ### Purpose of the model
 The purpose of implementing the CRPS model is to introduce calibrated uncertainty quantification (UQ) for water temperature predictions for all lead times.
-What this means in simpler terms, is that instead of saying "The temperature will be 80 degrees" we are trying to say "We are 95% confident the temperature will be between 78-82 degrees". Uncertainty quantification simply means we are taking in unknown variables and parameters to produce a likely range of possible values instead of predicting an exact value.
+What this means in simpler terms, is that instead of saying "The temperature will be 80 degrees" we are trying to say "We are confident the temperature will be between 78-82 degrees". Uncertainty quantification simply means we are taking in unknown variables and parameters to produce a likely range of possible values instead of predicting an exact value.
 
 ### How this differs from the current MRE cold stunning models
 There are 3 main differences between CRPS and MRE
