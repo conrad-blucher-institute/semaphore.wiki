@@ -1,3 +1,5 @@
+# Overview
+
 ### CRPS Definition
 CRPS stands for Continuously Ranked Probability Score which measures how well a probability distribution matches a real value. For our purposes, we need to know that the CRPS model is composed of 10 ensemble members (aka 10 separate .keras files). Each of these 10 members is fed 100 different input vectors. For each input vector fed to each model, 100 outputs are made. From these 100 outputs, a vertical spread of probable values is made, where each value has the same probability of occurring (each output has a 1 in 100 chance of occurring in this case). 
 
@@ -34,30 +36,103 @@ All members of the CRPS model share the same architecture meaning:
 * All members have the same loss function
 * All members have the same inputs
 
+Lastly, each of the 10 ensemble members corresponds to 1 verified time.
+
+# Implementation
+
+### Inputs
+We will need:
+* 24 hours of water and air temperatures ordered from the present to the past (descending order)
+* predicted air temperatures (same count as the lead time)
+* TWC inputs (100 different input vectors/prototypes)
 
 
-
- 
-
-
+### Data Ordering and Validation
+TBD.
 
 
+### Database and Architecture Considerations
+We need to support multiple keras files per DSPEC. Some possible ways of doing this:
+* Ensemble group ID
+* Member group ID
+
+For storage method considerations we have the options of:
+* storing 1 long row
+* storing multiple rows
+* making a new output table for large ensemble outputs
+
+We are currently leaning towards a single run of the CRPS model to be 1 row. Meaning running each of the 10 members produces 10 rows. 
+
+For what we are actually storing, we have the options of:
+* storing raw predictions
+* storing post-processed predictions
 
 
+### Keras File Compatibility Implementation
+See https://github.com/conrad-blucher-institute/semaphore/issues/773.
+
+To support keras files, we have decided to follow the proposed solution below:
+```def __load_model(self, modelPath) -> None:
+    """Private method to load a model saved as an h5 or keras file designated
+    in the dspec file using TensorFlow/Keras
+    """
+    model_folder = construct_true_path(getenv('MODEL_FOLDER_PATH'))
+    
+    # Check if the path already has an extension
+    if modelPath.endswith('.h5') or modelPath.endswith('.keras'):
+        model_file_path = model_folder + modelPath
+    else:
+        # Try .keras first, then fall back to .h5
+        keras_path = model_folder + modelPath + '.keras'
+        h5_path = model_folder + modelPath + '.h5'
+        
+        if path.exists(keras_path):
+            model_file_path = keras_path
+        elif path.exists(h5_path):
+            model_file_path = h5_path
+        else:
+            raise Semaphore_Exception(
+                f'Model file for {modelPath} not found! '
+                f'Searched for:\n  {keras_path}\n  {h5_path}'
+            )
+    
+    if not path.exists(model_file_path): 
+        raise Semaphore_Exception(f'Model file {modelPath} not found at {model_file_path}!')
+    
+    return load_model(model_file_path, compile=False)
+```
+
+### Multi-Member DSPEC Implementation
+See https://github.com/conrad-blucher-institute/semaphore/issues/775.
+
+The proposed solution is to add something along the lines of
+```
+"ensembleInfo": {
+    "isEnsemble": true,
+    "memberCount": 30,
+    "filePattern": "{modelFileName}_member{i}.keras"
+}
+```
+to dspec files then refactoring dspecParser and make_prediction() to loop over the member count and load each member.
+
+### Multi Model Data Handling Implementation
+See https://github.com/conrad-blucher-institute/semaphore/issues/784.
+
+The proposed solution is to backup and reset the data base to be empty to start fresh instead of doing a very large database migration. This is because for actually storing data, we can pickle and depickle data into bytea for efficient storage. This would require us to also refactor semaphore's internals to deal with tensors to represent data. 
+
+Some other considerations for this implementation are:
+* what to do with meta data? We only want to pickle data only since pickling is a costly operation
+* can a second outputs table be made to support more complex outputs while keeping the old outputs table? This would allow current models to function as is.
 
 
+# Other
 
-
-
-
-
-
-
-
-
-
-
-
+### References 
+* Keras file comparability proposed solution - https://github.com/conrad-blucher-institute/semaphore/issues/773
+* Multi member dspec proposed solution - https://github.com/conrad-blucher-institute/semaphore/issues/775
+* Multi model data handling proposed solution - https://github.com/conrad-blucher-institute/semaphore/issues/784
+* CRPS team planning presentation - https://docs.google.com/presentation/d/11sTygaaFqFwY6deRksbwaRVIaFCwRHGU-ikH8G-eYYc/edit?usp=sharing
+* CRPS and NLL presentation - https://docs.google.com/presentation/d/1Wa8QQH-hR5YqApmCdBc5C0KA8vNi1C44/edit?usp=sharing&ouid=114208857359944109618&rtpof=true&sd=true
 
 
 
