@@ -2,13 +2,13 @@
 CRPS stands for Continuously Ranked Probability Score which measures how well a probability distribution matches a real value. For our purposes, we need to know that the CRPS model is composed of 10 ensemble members (aka 10 separate .keras files). Each of these 10 members is fed 100 different input vectors. For each input vector fed to each model, 100 outputs are made. From these 100 outputs, a vertical spread of probable values is made, where each value has the same probability of occurring (each output has a 1 in 100 chance of occurring in this case). 
 
 The equations and variables for inputs, outputs, models, and lead times is shown below:
-* 1 CRPS ensemble model = 10 ensemble members (aka 10 .keras files)
-* 1 member = 100 outputs 
-* We receive 100 prototypes from TWC. Each prototype is an input vector of values
-* Therefore, 100 outputs points * 100 input vectors = 10,000 outputs per member
-* Then, 10,000 outputs per member * 10 members = 100,000 total outputs for a single lead time
-# Lastly, 100,000 total outputs per lead time * X number of lead times = the total outputs across all members and lead times
-* Or in full, X number of lead times * 10 CRPS members * 100 input vectors * 100 outputs per input vector
+1. 1 CRPS ensemble model = 10 ensemble members (aka 10 .keras files)
+2. 1 member = 100 outputs 
+3. We receive 100 prototypes from TWC. Each prototype is an input vector of values
+4. Therefore, 100 outputs points * 100 input vectors = 10,000 outputs per member
+5. Then, 10,000 outputs per member * 10 members = 100,000 total outputs for a single lead time
+6. Lastly, 100,000 total outputs per lead time * X number of lead times = the total outputs across all members and lead times
+7. Or in full, X number of lead times * 10 CRPS members * 100 input vectors * 100 outputs per input vector
 
 
 
