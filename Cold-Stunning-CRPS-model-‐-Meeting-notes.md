@@ -10,7 +10,34 @@ The equations and variables for inputs, outputs, models, and lead times is shown
 6. Lastly, 100,000 total outputs per lead time * X number of lead times = the total outputs across all members and lead times
 7. Or in full, X number of lead times * 10 CRPS members * 100 input vectors * 100 outputs per input vector
 
+### Purpose of the model
+The purpose of implementing the CRPS model is to introduce calibrated uncertainty quantification (UQ) for water temperature predictions for all lead times.
+What this means in simpler terms, is that instead of saying "The temperature will be 80 degrees" we are trying to say "We are 95% confident the temperature will be between 78-82 degrees". Uncertainty quantification simply means we are taking in unknown variables and parameters to produce a likely range of possible values instead of predicting an exact value.
 
+### How this differs from the current MRE cold stunning models
+There are 3 main differences between CRPS and MRE
+* The models themselves
+* The output of the models
+* The inputs for the models 
+
+Addressing the models themselves, each member/model has different weights and biases meaning the same inputs fed to 2 different models, will produce different outputs. Following this, the MRE models have a behavior of "multi-run single-model" where where 1 model is ran many times. In contrast, the CRPS model has a behavior of "multi-run multi-model" where many models (10 members/models) are ran many times. 
+
+For the output differences, the MRE models produce 1 output point per input vector, while the CRPS model produces 100 output points per input vector, per member. 
+
+Lastly, for the input differences, this is where CRPS and MRE are alike. This means we are using different input vectors per run of the model. For MRE, this means using 100 different input vectors and running the same model 100 different times, while for CRPS this means using 100 different input vectors and running each of the 10 members 100 different times. 
+
+
+### Member Characteristics
+All members of the CRPS model share the same architecture meaning:
+* All members have the same code
+* All members have the same activation function
+* All members have the same loss function
+* All members have the same inputs
+
+
+
+
+ 
 
 
 
