@@ -7,8 +7,8 @@ The equations and variables for inputs, outputs, models, and lead times is shown
 * We receive 100 prototypes from TWC. Each prototype is an input vector of values
 * Therefore, 100 outputs points * 100 input vectors = 10,000 outputs per member
 * Then, 10,000 outputs per member * 10 members = 100,000 total outputs for a single lead time
-* -------------------------------------------------------------------------------------------
-* Or generally, X number of lead times * 10 CRPS members * 100 outputs per input vector * 100 TWC input prototypes 
+# Lastly, 100,000 total outputs per lead time * X number of lead times = the total outputs across all members and lead times
+* Or in full, X number of lead times * 10 CRPS members * 100 input vectors * 100 outputs per input vector
 
 
 
