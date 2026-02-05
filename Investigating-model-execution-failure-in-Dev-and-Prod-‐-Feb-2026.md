@@ -1,4 +1,4 @@
-*see also [this link](https://docs.google.com/document/d/1yUCsn5wMJI8da9BMkrrDsJqBT9zbfF9e/)*
+*created from [this google doc](https://docs.google.com/document/d/1yUCsn5wMJI8da9BMkrrDsJqBT9zbfF9e/)*
 
 ## **Semaphore Dev VS Prod**
 
