@@ -42,7 +42,7 @@ Lastly, each of the 10 ensemble members corresponds to 1 verified time.
 
 ### Inputs
 We will need:
-* 24 hours of water and air temperatures ordered from the present to the past (descending order)
+* 24 hours of water and air temperatures (semaphore requires chronologically ascending order)
 * predicted air temperatures (same count as the lead time)
 * TWC inputs (100 different input vectors/prototypes)
 
