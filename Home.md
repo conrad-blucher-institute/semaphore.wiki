@@ -22,14 +22,6 @@ Here you can find some information about Semaphore including some documentation 
   - [[Spring 2025 Goals|Spring-2025-Goals]]
   </details>
 
-  <details>
-  <summary><b> Misc documentation </b></summary>
-  <h5> Misc documentation </h5>
-
-  - [[Handling GRIB2 files with wgrib2|Handling-GRIB2-files-with-wgrib2]]
-  - [[NDFD Information|NDFD-Information]]
-  </details>
-
 </details>
 
 <details>
@@ -40,6 +32,16 @@ Here you can find some information about Semaphore including some documentation 
   - [[Investigating Model Execution Failures In Dev February 7‐9, 2026|Investigating-Model-Execution-Failures-In-Dev-February-7‐9,-2026]]
   - [[Investigating model execution failure in Dev and Prod ‐ Feb 2026|Investigating-model-execution-failure-in-Dev-and-Prod-‐-Feb-2026]]
   - [[Investigation Lighthouse NOAATANDC Errors March 2026|Investigation-Lighthouse-NOAATANDC-Errors-March-2026]]
+  - [[Undestanding uvicorn processes and threads|Undestanding-uvicorn-processes-and-threads]]
+</details>
+
+
+<details>
+<summary><b> Misc documentation </b></summary>
+<h4> Misc documentation </h4>
+
+  - [[Handling GRIB2 files with wgrib2|Handling-GRIB2-files-with-wgrib2]]
+  - [[NDFD Information|NDFD-Information]]
 </details>
 
 <details>
